@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "scope": "additional archive, metadata, CSV values, truth linkage, partial deterministic prefix comparison; no full probability rerun",
+  "pilot_prefix_matches": 112,
+  "method_prefix_matches": 334,
+  "truths_percent": {
+    "0": 3.534071004873604,
+    "1/4": 4.402576439501406,
+    "1/2": 5.359840732487157,
+    "3/4": 6.400354692355763,
+    "1": 7.456656995736221
+  },
+  "method_counts": {
+    "A_DKW": {
+      "records": 2000,
+      "mean_abs_error_pp": 43.152681843621615,
+      "coverage": {
+        "covered": 2000
+      },
+      "decision": {
+        "inconclusive": 2000
+      },
+      "direction_accuracy": {
+        "not_wrong": 2000
+      },
+      "fallback": {
+        "False": 2000
+      },
+      "setting_mean_width_range_pp": [
+        94.52650745595301,
+        99.72715536392865
+      ]
+    },
+    "B_plugin": {
+      "records": 2000,
+      "mean_abs_error_pp": 4.033106522883658,
+      "decision": {
+        "supported": 1666,
+        "exceeded": 334
+      },
+      "point_accuracy": {
+        "correct": 952,
+        "wrong": 1048
+      },
+      "fft_inside_point_enclosure": {
+        "True": 2000
+      }
+    },
+    "C_CP_oracle": {
+      "records": 2000,
+      "mean_abs_error_pp": 0.10509478637366212,
+      "coverage": {
+        "covered": 1964,
+        "missed": 36
+      },
+      "decision": {
+        "supported": 745,
+        "inconclusive": 230,
+        "exceeded": 1025
+      },
+      "direction_accuracy": {
+        "not_wrong": 2000
+      },
+      "fallback": {
+        "False": 2000
+      },
+      "setting_mean_width_range_pp": [
+        0.050205207794833895,
+        1.0335567752022916
+      ]
+    }
+  }
+}

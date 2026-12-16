@@ -1,0 +1,104 @@
+{
+  "grid": {
+    "law_configurations": 4960,
+    "marginal_family_configurations": 4174,
+    "rectangle_checks": 1152498,
+    "denominator": 4,
+    "strict_acceptance_counts": [
+      1,
+      2,
+      3
+    ],
+    "increment_budgets": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "n": [
+      1,
+      2,
+      3
+    ],
+    "note": "Counts include configurations shared across different supports; not distinct distributions across configurations."
+  },
+  "example": {
+    "strict_counts": [
+      0,
+      2
+    ],
+    "strict_acceptance": 2,
+    "loose_acceptance": 6,
+    "loose_marginal_weights": [
+      24,
+      24,
+      21,
+      13,
+      10,
+      5,
+      3
+    ],
+    "strict_upper_weight": 29,
+    "strict_risk": "29/100",
+    "loose_risk": "47/150",
+    "dimension": 2,
+    "results": [
+      {
+        "n": 7,
+        "strict_cutoff": 1,
+        "loose_cutoff": 8,
+        "lower_fraction": "193779864/6103515625",
+        "upper_fraction": "12986348409/195312500000",
+        "lower_percent": 3.174889291776,
+        "upper_percent": 6.649010385408
+      },
+      {
+        "n": 20,
+        "strict_cutoff": 7,
+        "loose_cutoff": 29,
+        "lower_fraction": "92705320289709672942752748117/2328306436538696289062500000000",
+        "upper_fraction": "15199354781277968043450280594521/190734863281250000000000000000000",
+        "lower_percent": 3.981663188095083,
+        "upper_percent": 7.968839319566663
+      },
+      {
+        "n": 40,
+        "strict_cutoff": 18,
+        "loose_cutoff": 62,
+        "lower_fraction": "29686312622480576878580087323714866423126092001569483178902037/555111512312578270211815834045410156250000000000000000000000000",
+        "upper_fraction": "2156145669505145538614739702337128920818866023673691436067489377282991/23283064365386962890625000000000000000000000000000000000000000000000000",
+        "lower_percent": 5.3478106585843035,
+        "upper_percent": 9.260575135936625
+      }
+    ]
+  },
+  "audit_counterexample": {
+    "strict_risk": "9/20",
+    "loose_risk": "19/40",
+    "alpha": "23/50",
+    "n": 1,
+    "settings": [
+      {
+        "delta": "2/5",
+        "strict_cutoff": 0,
+        "loose_cutoff": 1,
+        "A": "1/10",
+        "B": "2/5"
+      },
+      {
+        "delta": "4/5",
+        "strict_cutoff": 1,
+        "loose_cutoff": 2,
+        "A": "7/10",
+        "B": "2/5"
+      }
+    ],
+    "minima": [
+      "1/10",
+      "2/5"
+    ],
+    "feasible_grid_laws": 10,
+    "simultaneous_minimum_exists": false,
+    "note": "Analytical proof for all real masses in memo; different nominal levels, illustrative only."
+  }
+}

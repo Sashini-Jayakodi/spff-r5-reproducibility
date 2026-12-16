@@ -1,0 +1,32 @@
+{
+  "protocol": "Task3 frozen v1",
+  "seed": 20261215,
+  "bit_generator": "PCG64",
+  "replications": 200,
+  "scenarios": [
+    "0",
+    "1/4",
+    "1/2",
+    "3/4",
+    "1"
+  ],
+  "budgets": [
+    261,
+    1044
+  ],
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "authorization": {
+    "authorization": "USER_AUTHORIZED_INTERNAL_EXECUTION",
+    "independent_human_review": "NOT_ESTABLISHED",
+    "basis": "User Task 4 prompt, 2026-12-15, sections 1 and 4: internal scientific execution authorized; external review not established."
+  },
+  "status": "COMPLETE",
+  "pilots": 2000,
+  "method_rows": 6000,
+  "seconds": 11993.5032708,
+  "peak_rss": null,
+  "rss_unit": "KiB Linux; bytes macOS; null Windows"
+}

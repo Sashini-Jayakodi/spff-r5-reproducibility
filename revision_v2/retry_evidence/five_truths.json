@@ -1,0 +1,176 @@
+{
+  "status": "PASS",
+  "scope": "separate directed integer recurrences, all five frozen population truths, 8-decimal agreement and overlapping enclosures",
+  "rows": [
+    {
+      "t": "0",
+      "task2": {
+        "no_certificate_approx": 0.7563083849888718,
+        "strict_pass_approx": 0.24369161501112824,
+        "strict_safe_enclosure_approx": [
+          0.20835090488111285,
+          0.20835090505487405
+        ],
+        "n": 784,
+        "t": "0",
+        "cutoffs_loose_strict": [
+          676,
+          218
+        ],
+        "F_enclosure": [
+          "0.03534070995625416",
+          "0.03534071013001538"
+        ],
+        "F_width": "1.7376122E-10",
+        "derivative_enclosure": [
+          "0.03298624517364288",
+          "0.0329862451749806976"
+        ],
+        "rounded_8dp_agree": true,
+        "rounded_8dp": "3534071/100000000"
+      },
+      "task3_enclosure": [
+        "3259605159581093/92233720368547758",
+        "1086535058980333/30744573456182586"
+      ],
+      "rounded_8dp": "3534071/100000000",
+      "status": "PASS"
+    },
+    {
+      "t": "1/4",
+      "task2": {
+        "no_certificate_approx": 0.7563083849888718,
+        "strict_pass_approx": 0.24369161501112824,
+        "strict_safe_enclosure_approx": [
+          0.1996658505363831,
+          0.19966585070674886
+        ],
+        "n": 784,
+        "t": "1/4",
+        "cutoffs_loose_strict": [
+          676,
+          218
+        ],
+        "F_enclosure": [
+          "0.04402576430437936",
+          "0.04402576447474511"
+        ],
+        "F_width": "1.7036575E-10",
+        "derivative_enclosure": [
+          "0.0365079985442629632",
+          "0.036507998545604544"
+        ],
+        "rounded_8dp_agree": true,
+        "rounded_8dp": "275161/6250000"
+      },
+      "task3_enclosure": [
+        "225592224094786/5124095576030431",
+        "2030330025368219/46116860184273879"
+      ],
+      "rounded_8dp": "275161/6250000",
+      "status": "PASS"
+    },
+    {
+      "t": "1/2",
+      "task2": {
+        "no_certificate_approx": 0.7563083849888718,
+        "strict_pass_approx": 0.24369161501112824,
+        "strict_safe_enclosure_approx": [
+          0.1900932076081978,
+          0.1900932077747765
+        ],
+        "n": 784,
+        "t": "1/2",
+        "cutoffs_loose_strict": [
+          676,
+          218
+        ],
+        "F_enclosure": [
+          "0.05359840723635172",
+          "0.05359840740293041"
+        ],
+        "F_width": "1.6657869E-10",
+        "derivative_enclosure": [
+          "0.040057499910191232",
+          "0.0400574999115346944"
+        ],
+        "rounded_8dp_agree": true,
+        "rounded_8dp": "5359841/100000000"
+      },
+      "task3_enclosure": [
+        "4943580505079323/92233720368547758",
+        "17285246579455/322495525764153"
+      ],
+      "rounded_8dp": "5359841/100000000",
+      "status": "PASS"
+    },
+    {
+      "t": "3/4",
+      "task2": {
+        "no_certificate_approx": 0.7563083849888718,
+        "strict_pass_approx": 0.24369161501112824,
+        "strict_safe_enclosure_approx": [
+          0.17968806801288187,
+          0.1796880681722817
+        ],
+        "n": 784,
+        "t": "3/4",
+        "cutoffs_loose_strict": [
+          676,
+          218
+        ],
+        "F_enclosure": [
+          "0.06400354683884654",
+          "0.06400354699824635"
+        ],
+        "F_width": "1.5939981E-10",
+        "derivative_enclosure": [
+          "0.042894292102982208",
+          "0.042894292104327552"
+        ],
+        "rounded_8dp_agree": true,
+        "rounded_8dp": "1280071/20000000"
+      },
+      "task3_enclosure": [
+        "327960291198756/5124095576030431",
+        "59629144015229/931653741096442"
+      ],
+      "rounded_8dp": "1280071/20000000",
+      "status": "PASS"
+    },
+    {
+      "t": "1",
+      "task2": {
+        "no_certificate_approx": 0.7563083849888718,
+        "strict_pass_approx": 0.24369161501112824,
+        "strict_safe_enclosure_approx": [
+          0.16912504499293132,
+          0.16912504512263168
+        ],
+        "n": 784,
+        "t": "1",
+        "cutoffs_loose_strict": [
+          676,
+          218
+        ],
+        "F_enclosure": [
+          "0.07456656988849653",
+          "0.07456657001819689"
+        ],
+        "F_width": "1.2970036E-10",
+        "derivative_enclosure": [
+          "0.0390302984557670016",
+          "0.0390302984570878848"
+        ],
+        "rounded_8dp_agree": true,
+        "rounded_8dp": "7456657/100000000"
+      },
+      "task3_enclosure": [
+        "89318859166331/1197840524266854",
+        "382086231598373/5124095576030431"
+      ],
+      "rounded_8dp": "7456657/100000000",
+      "status": "PASS"
+    }
+  ]
+}

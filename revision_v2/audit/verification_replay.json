@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETE_STRUCTURE_AND_SUMMARY_PASS",
+  "pilots": 2000,
+  "method_rows": 6000,
+  "groups": 30,
+  "full_pilots": 2000,
+  "scope": "seed replay, row order, numerical comparisons and summaries; not independent probability calculation"
+}

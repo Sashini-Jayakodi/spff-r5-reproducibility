@@ -1,0 +1,27 @@
+{
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "scripts_executed": [
+    "new_decision_analysis.py",
+    "certified_endpoint_check.py",
+    "three_threshold_coupling.py",
+    "pilot_size_sensitivity.py",
+    "boundary_inversion.py",
+    "full_support_prefix.py",
+    "spff_r5_fft_path_experiment.py",
+    "spff_r5_fft_verify.py",
+    "spff_r5_conditional_pilot_verify.py",
+    "spff_r5_generality_probe.py",
+    "spff_r5_nonfft_recurrence_check.py",
+    "nonterminal_exact_verification.py",
+    "render_figure.py",
+    "historical_pilot_15.py"
+  ],
+  "expected_json_reports_matched": 9,
+  "historical_pilot_counts": [
+    15,
+    14,
+    15
+  ],
+  "status": "PASS scoped standalone supplemental runner; not a full repository or specialist audit"
+}

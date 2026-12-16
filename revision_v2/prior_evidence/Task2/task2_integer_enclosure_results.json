@@ -1,0 +1,107 @@
+{
+  "method": "uint64 fixed point, exact directed integer division",
+  "scale": 100000000000000000,
+  "numpy": "2.3.5",
+  "rows": [
+    {
+      "no_certificate_approx": 0.90904879841609,
+      "strict_pass_approx": 0.09095120158391,
+      "strict_safe_enclosure_approx": [
+        0.07043172529847,
+        0.07043172529847
+      ],
+      "n": 7,
+      "t": "0",
+      "cutoffs_loose_strict": [
+        3,
+        0
+      ],
+      "F_enclosure": [
+        "0.02051947628544",
+        "0.02051947628544"
+      ],
+      "F_width": "0",
+      "derivative_enclosure": [
+        "0.0419366965248",
+        "0.0419366965248"
+      ],
+      "rounded_8dp_agree": true,
+      "rounded_8dp": "512987/25000000"
+    },
+    {
+      "no_certificate_approx": 0.90904879841609,
+      "strict_pass_approx": 0.09095120158391,
+      "strict_safe_enclosure_approx": [
+        0.02577481062071,
+        0.02577481062071
+      ],
+      "n": 7,
+      "t": "1",
+      "cutoffs_loose_strict": [
+        3,
+        0
+      ],
+      "F_enclosure": [
+        "0.0651763909632",
+        "0.0651763909632"
+      ],
+      "F_width": "0",
+      "derivative_enclosure": [
+        "0.06551192051712",
+        "0.06551192051712"
+      ],
+      "rounded_8dp_agree": true,
+      "rounded_8dp": "6517639/100000000"
+    },
+    {
+      "no_certificate_approx": 0.7563083849888718,
+      "strict_pass_approx": 0.24369161501112824,
+      "strict_safe_enclosure_approx": [
+        0.20835090488111285,
+        0.20835090505487405
+      ],
+      "n": 784,
+      "t": "0",
+      "cutoffs_loose_strict": [
+        676,
+        218
+      ],
+      "F_enclosure": [
+        "0.03534070995625416",
+        "0.03534071013001538"
+      ],
+      "F_width": "1.7376122E-10",
+      "derivative_enclosure": [
+        "0.03298624517364288",
+        "0.0329862451749806976"
+      ],
+      "rounded_8dp_agree": true,
+      "rounded_8dp": "3534071/100000000"
+    },
+    {
+      "no_certificate_approx": 0.7563083849888718,
+      "strict_pass_approx": 0.24369161501112824,
+      "strict_safe_enclosure_approx": [
+        0.16912504499293132,
+        0.16912504512263168
+      ],
+      "n": 784,
+      "t": "1",
+      "cutoffs_loose_strict": [
+        676,
+        218
+      ],
+      "F_enclosure": [
+        "0.07456656988849653",
+        "0.07456657001819689"
+      ],
+      "F_width": "1.2970036E-10",
+      "derivative_enclosure": [
+        "0.0390302984557670016",
+        "0.0390302984570878848"
+      ],
+      "rounded_8dp_agree": true,
+      "rounded_8dp": "7456657/100000000"
+    }
+  ]
+}
